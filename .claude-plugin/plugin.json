@@ -1,0 +1,9 @@
+{
+  "name": "obsidian-plugin-creator",
+  "version": "0.1.0",
+  "description": "Create Obsidian plugins with full workflow support: scaffold, implement, test, and publish",
+  "author": {
+    "name": "Ryan"
+  },
+  "keywords": ["obsidian", "plugin", "development", "typescript"]
+}
